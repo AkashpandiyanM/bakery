@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background-color: #f7efe6;
+  color: #3f2b24;
+}
+
+html.dark {
+  color-scheme: dark;
+  background-color: #1f1b18;
+  color: #f5e6d3;
+}
+
+body {
+  @apply bg-cream text-bakery antialiased;
+}
+
+body.dark {
+  @apply bg-[#191514] text-cream;
+}
+
+/* Global Input Field Specifications */
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="file"]),
+textarea,
+select {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 12px !important;
+  padding: 12px 16px !important;
+  font-size: 0.875rem !important;
+  line-height: 1.25rem !important;
+  outline: none !important;
+  transition: all 0.2s ease-in-out !important;
+}
+
+/* Dedicated Search Input & Icon Alignment Rules */
+.search-box-container {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.search-icon-fixed,
+.search-box-container .search-icon-fixed,
+.relative > svg.search-icon-fixed,
+.relative > svg.text-bakery\/40,
+.relative > svg.text-slate-400,
+.relative > svg.text-\[\#808080\] {
+  position: absolute !important;
+  left: 16px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  font-size: 18px !important;
+  width: 18px !important;
+  height: 18px !important;
+  color: #6b7280 !important;
+  pointer-events: none !important;
+  z-index: 10 !important;
+}
+
+input.search-input-field,
+input.pl-11 {
+  height: 48px !important;
+  padding-left: 48px !important;
+  padding-right: 16px !important;
+  border-radius: 30px !important;
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border: 1px solid #d1d5db !important;
+  font-size: 0.875rem !important;
+  line-height: 1.25rem !important;
+  outline: none !important;
+  transition: all 0.2s ease-in-out !important;
+}
+
+input.search-input-field::placeholder,
+input.pl-11::placeholder {
+  color: #808080 !important;
+  opacity: 1 !important;
+}
+
+input.search-input-field:focus,
+input.pl-11:focus {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border-color: #ffd700 !important;
+  box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.35) !important;
+}
+
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="file"])::placeholder,
+textarea::placeholder,
+select::placeholder {
+  color: #808080 !important;
+  opacity: 1 !important;
+}
+
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="file"]):focus,
+textarea:focus,
+select:focus {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border-color: #ffd700 !important;
+  box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.35) !important;
+}
+
+/* Specific styling for Date Pickers */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  filter: invert(0);
+}
+
+
+
